@@ -24,5 +24,26 @@ public class Application2 {
         *     입력되는 값에 공백문자가 포함되면 버퍼에 값이 남아있기 때문에
         *     오류가 발생될 수 있다.
         * */
+
+        System.out.print("문자(단어) 입력 : ");
+        String word = sc.nextLine(); // 문잡 입력이 예상되면 nextLine() 사용 권장
+        System.out.println("word = " + word);
+
+        System.out.print("숫자 입력 : ");
+        int num2 = sc.nextInt();
+        sc.nextLine(); // 입력 버퍼에 남은 개행 문자 제거
+        System.out.println("num2 = " + num2);
+
+        /* 3. Scanner는 문자 1개(char) 입력을 지원하지 않는다 */
+        System.out.print("문자 1개 입력 : ");
+        // char ch = sc.nextChar(); // nextChar()는 존재 X
+        char ch = sc.nextLine().charAt(0);
+        // char String.charAt(index) :
+        // 문자열에서 지정된 index번째 문자 1개를 char 형태로 반환
+        // (index는 0번부터 시작)
+        System.out.println("ch = " + ch);
+
+
+
     }
 }

@@ -1,2 +1,8 @@
 /00_DVCS/*
-!/00_DVCS/my-first-remote-repository/*
+!/00_DVCS/my-first-remote-repository
+
+/01_java/JavaTest.class
+/01_java/JavaTest.java
+/01_java/test-project
+/01_java/.idea
+
