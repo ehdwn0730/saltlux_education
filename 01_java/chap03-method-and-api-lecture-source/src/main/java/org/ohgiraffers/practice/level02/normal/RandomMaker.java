@@ -4,12 +4,16 @@ import java.util.Random;
 
 public class RandomMaker {
     public int generate(){
-        Random random = new Random();
-        return random.nextInt(100) + 1;
+        /* Math 사용하지 않고 생성 */
+        // Random random = new Random();
+        // return random.nextInt(100) + 1;
+        return (int)(Math.random() * 100) + 1;
     }
 
     public int generateInRange(int min, int max){
-        Random random = new Random();
-        return random.nextInt(max - min + 1) + min;
+        /* Math 사용하지 않고 생성 */
+        // Random random = new Random();
+        // return random.nextInt(max - min + 1) + min;
+        return (int)(Math.random() * (max - min + 1)) + min;
     }
 }
