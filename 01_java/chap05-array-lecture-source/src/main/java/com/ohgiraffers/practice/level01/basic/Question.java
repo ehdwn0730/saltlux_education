@@ -1,4 +1,4 @@
-package com.ohgiraffers.level01.basic;
+package com.ohgiraffers.practice.level01.basic;
 
 public class Question {
 

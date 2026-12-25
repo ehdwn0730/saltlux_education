@@ -25,7 +25,7 @@ public class C_while {
 
         String input = ""; // 입력 받은 문자열을 저장할 변수 선언 및 초기화
 
-        // String.equals(String other) :  문자열 갑 ㅅ비교
+        // String.equals(String other) :  문자열 값 비교
         while(!input.equals("exit")){ // 입력 받은 문자열이 "exit"이 아닐 경우
 
             System.out.print("문자열 입력 : ");
