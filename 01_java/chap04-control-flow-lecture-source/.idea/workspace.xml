@@ -6,17 +6,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d8ab76d-7f4e-44f2-a25f-76ad37afb25f" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level02/normal/Application02.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level02/normal/Application03.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level03/hard/Application01.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level03/hard/Application02.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level03/hard/Application03.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level03/hard/Application04.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section01/array/Application3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section02/dimensional/Application1.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level02/normal/Application01.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/level02/normal/Application01.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/looping/C_while.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/looping/C_while.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,6 +33,23 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0002479970701725" />
+      <entry key="S2" value="1.2500609881851685" />
+      <entry key="S5" value="2.1089714204176895" />
+      <entry key="S10" value="2.9791493907705116" />
+      <entry key="S30" value="5.823143644378221" />
+      <entry key="S60" value="10.428939625180844" />
+      <entry key="M2" value="17.82122704033345" />
+      <entry key="M5" value="30.052874088757815" />
+      <entry key="M10" value="38.00164340980636" />
+      <entry key="M15" value="41.44776633325565" />
+      <entry key="M30" value="45.415150584123715" />
+      <entry key="H1" value="47.623667327271825" />
+      <entry key="H2" value="48.7899470431682" />
+      <entry key="H4" value="49.3893835349265" />
+      <entry key="D1" value="49.897443935332035" />
+      <entry key="W1" value="49.985329733219025" />
+      <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0000008134692615" />
       <entry key="S2" value="1.0661510702366304" />
       <entry key="S5" value="1.885074552405122" />
@@ -59,6 +68,23 @@
       <entry key="W1" value="287.08928449763744" />
     </decayedCancelled>
     <decayedSelected>
+      <entry key="MS100" value="1.0412848023665064E-134" />
+      <entry key="MS500" value="1.5977686900515375E-27" />
+      <entry key="S2" value="2.010808082800409E-7" />
+      <entry key="S5" value="0.002356671926851782" />
+      <entry key="S10" value="0.06205644651782129" />
+      <entry key="S30" value="0.681299965220919" />
+      <entry key="S60" value="1.69847469837874" />
+      <entry key="M2" value="3.5061840850126376" />
+      <entry key="M5" value="6.852506567503922" />
+      <entry key="M10" value="9.215823330782609" />
+      <entry key="M15" value="10.2783554305875" />
+      <entry key="M30" value="11.526725117227965" />
+      <entry key="H1" value="12.232483503112519" />
+      <entry key="H2" value="12.608144484312517" />
+      <entry key="H4" value="12.801998592017593" />
+      <entry key="D1" value="12.966707467247671" />
+      <entry key="W1" value="12.995236708902569" />
       <entry key="MS100" value="7.726077243623027E-254" />
       <entry key="MS500" value="2.3855680474526324E-51" />
       <entry key="S2" value="2.2100288969826387E-13" />
@@ -78,6 +104,23 @@
       <entry key="W1" value="44.5092603431322" />
     </decayedSelected>
     <decayedShown>
+      <entry key="MS100" value="0.054787857582252186" />
+      <entry key="MS500" value="0.5596029449348587" />
+      <entry key="S2" value="1.0988252852964309" />
+      <entry key="S5" value="2.02566410950186" />
+      <entry key="S10" value="2.9776582002119194" />
+      <entry key="S30" value="6.438528494880029" />
+      <entry key="S60" value="12.055319024396352" />
+      <entry key="M2" value="21.254215404614815" />
+      <entry key="M5" value="36.84553380086031" />
+      <entry key="M10" value="47.17632926720437" />
+      <entry key="M15" value="51.69531742742572" />
+      <entry key="M30" value="56.92448708314196" />
+      <entry key="H1" value="59.84689521863706" />
+      <entry key="H2" value="61.39331440849896" />
+      <entry key="H4" value="62.18895505419733" />
+      <entry key="D1" value="62.86374143781737" />
+      <entry key="W1" value="62.98050774082175" />
       <entry key="MS100" value="0.05255602595335716" />
       <entry key="MS500" value="0.5547852940225816" />
       <entry key="S2" value="0.923840993742023" />
@@ -113,6 +156,7 @@
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application02.main()].executor": "Run",
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application03.main()].executor": "Run",
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application04.main()].executor": "Run",
+    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application05.main()].executor": "Run",
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application01.main()].executor": "Run",
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application02.main()].executor": "Run",
     "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application03.main()].executor": "Run",
@@ -125,14 +169,14 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/workspace/01_java/chap04-control-flow-lecture-source",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.java.frontend.codeInsight.highlighting.JavaColorSettingsPage"
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="SharedIndexes">
