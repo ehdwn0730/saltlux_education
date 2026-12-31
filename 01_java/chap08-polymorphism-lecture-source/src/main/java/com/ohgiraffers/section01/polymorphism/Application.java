@@ -30,8 +30,6 @@ public class Application {
         animal0.move();
         tiger1.move();
         animal1.move();
-
-
         // [정적(프로그램 실행 전 == 컴파일 단계) 바인딩]
         //  - 메서드 호출부가 참조 변수의 타입에 맞춰서 연결됨
         // 프로그램 실행 전 animal1.move() -> Animal 클래스의 move()
@@ -43,6 +41,9 @@ public class Application {
         animal2.move(); // 컴파일 단계 : Animal, 런타임 단계 : Goat
         animal3.move(); // 컴파일 단계 : Animal, 런타임 단계 : Rabbit
 
+
+
+
         System.out.println("======= 업캐스팅 / 다운캐스팅 =======");
         /*
         *  업캐스팅 : 자식 -> 부모
@@ -53,7 +54,6 @@ public class Application {
         *   -> 자식참조변수 = 자식인스턴스
         *
         * */
-
 
         // animal1,2,3는 "업캐스팅" 상태 이다.
         // -> 왜? 참조 변수가 부모(Animal)타입이므로
