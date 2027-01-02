@@ -1,4 +1,4 @@
-package com.ohgiraffers.level03.hard;
+package com.ohgiraffers.practice.level03.hard;
 
 public class Question {
 

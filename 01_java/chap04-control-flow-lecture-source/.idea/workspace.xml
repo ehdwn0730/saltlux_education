@@ -6,8 +6,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d8ab76d-7f4e-44f2-a25f-76ad37afb25f" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section01/array/Application3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section02/dimensional/Application1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../chap03-method-and-api-lecture-source/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -150,35 +149,35 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application01.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application02.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application03.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application04.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application05.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application01.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application02.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application03.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application01.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application02.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application03.main()].executor": "Run",
-    "Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application04.main()].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/workspace/01_java/chap04-control-flow-lecture-source",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application01.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application02.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application03.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application04.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level01.basic.Application05.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application01.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application02.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level02.normal.Application03.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application01.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application02.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application03.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap04-control-flow-lecture-source [:com.ohgiraffers.practice.level03.hard.Application04.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/workspace/01_java/chap04-control-flow-lecture-source&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

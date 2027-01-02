@@ -5,8 +5,8 @@ public class Calculator {
         return a + b;
     }
 
-    public void add(int a, int b, int c) {
-
+    public int add(int a, int b, int c) {
+        return a + b + c;
     }
 }
 

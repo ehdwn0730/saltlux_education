@@ -1,4 +1,4 @@
-package com.ohgiraffers.level02.normal;
+package com.ohgiraffers.practice.level02.normal;
 
 public class Application03 {
 
